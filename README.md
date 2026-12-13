@@ -1,5 +1,5 @@
 # Fortune Telling
-[こちら](https://taturon.com/fortune_telling/button.php)から遊んで頂けます!
+> **デモの公開は 2026-12-13 に終了しました。** ソースコードは引き続きご覧いただけます。
 
 ## 概要
 簡単なおみくじです。
